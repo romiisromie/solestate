@@ -14,7 +14,7 @@
 
 | Name | Role |
 |------|------|
-| Nurlan | Team Lead & Blockchain Developer |
+| ! | Team Lead & Blockchain Developer |
 | Ramina | UI/UX Designer & Frontend Developer |
 | Rakhat | Full-stack Developer |
 
