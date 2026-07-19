@@ -22,7 +22,7 @@
 
 ## Problem
 
-- Buying real estate requires hundreds of thousands of dollars
+- Buying virtual/real estate requires hundreds of thousands of dollars
 - No way to own a small fraction of a property
 - Rental income is not transparent
 - Ownership transfer is slow and expensive
