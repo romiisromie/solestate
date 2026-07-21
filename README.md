@@ -8,17 +8,12 @@
 
 [Live Demo](https://solestate-psi.vercel.app)
 
----
-
 ## Team
 
 | Name | Role |
 |------|------|
-| ! | Team Lead & Blockchain Developer |
-| Ramina | UI/UX Designer & Frontend Developer |
-| Rakhat | Full-stack Developer |
-
----
+| Ramina | Team Lead & UI/UX Designer & Frontend Developer |
+| Rakhat | Blockchain Developer & Full-stack Developer |
 
 ## Problem
 
@@ -27,13 +22,9 @@
 - Rental income is not transparent
 - Ownership transfer is slow and expensive
 
----
-
 ## Solution
 
 SolEstate tokenizes real estate into 1000 SPL tokens on Solana. Each token = 0.1% ownership. Rental income is distributed automatically through smart contracts.
-
----
 
 ## Why Solana
 
@@ -41,8 +32,6 @@ SolEstate tokenizes real estate into 1000 SPL tokens on Solana. Each token = 0.1
 - SPL tokens enforce ownership via wallet signature
 - Yield distributed to 100+ investors for fractions of a cent
 - Proof-of-Asset hash stored permanently in PDA
-
----
 
 ## Tech Stack
 
@@ -52,13 +41,9 @@ SolEstate tokenizes real estate into 1000 SPL tokens on Solana. Each token = 0.1
 - *Network:* Solana Devnet
 - *Deployment:* Vercel
 
----
-
 ## Live Demo
 
 https://solestate-psi.vercel.app
-
----
 
 ## Quick Start
 
