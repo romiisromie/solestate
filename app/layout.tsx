@@ -3,7 +3,7 @@ import { Geist } from 'next/font/google';
 import './globals.css';
 import { Providers } from './providers';
 
-const geist = Geist({ subsets: ['latin'] });
+const geist = Geist({ subsets: ['latin', 'cyrillic'] });
 
 export const metadata: Metadata = {
   title: 'SolEstate',
