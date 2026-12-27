@@ -33,10 +33,18 @@ SolEstate tokenizes real estate into 1000 SPL tokens on Solana. Each token = 0.1
 - Yield distributed to 100+ investors for fractions of a cent
 - Proof-of-Asset hash stored permanently in PDA
 
+## 3D Home Page
+
+- Scroll-driven flight over a 3D city with the three properties; drag to rotate a building
+- 1000 particles, one per token: sold tokens glow, and your previewed share lights up in gold
+- Liquid glass rendered in WebGL, with adjustable refraction, blur, dispersion, highlights and more
+- Day and night modes, a lighter mode for phones, and support for reduced motion
+
 ## Tech Stack
 
 - *Smart Contract:* Rust · Anchor Framework
 - *Frontend:* Next.js · TypeScript · TailwindCSS
+- *3D:* Three.js · custom GLSL shaders
 - *Wallet:* Phantom · Solana Wallet Adapter
 - *Network:* Solana Devnet
 - *Deployment:* Vercel
@@ -48,7 +56,7 @@ https://solestate-psi.vercel.app
 ## Quick Start
 
 ```bash
-git clone https://github.com/rkht111/solestate
+git clone https://github.com/romiisromie/solestate
 cd solestate
 npm install
 npm run dev
