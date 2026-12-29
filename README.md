@@ -6,7 +6,7 @@
 
 > Buy fractional ownership of real estate from $50 and earn rental income automatically on Solana.
 
-[Live Demo](https://solestate-psi.vercel.app)
+[Live Demo](https://solestate-lac.vercel.app)
 
 ## Team
 
@@ -51,7 +51,7 @@ SolEstate tokenizes real estate into 1000 SPL tokens on Solana. Each token = 0.1
 
 ## Live Demo
 
-https://solestate-psi.vercel.app
+https://solestate-lac.vercel.app
 
 ## Quick Start
 
