@@ -101,7 +101,7 @@ export default function Home() {
         <section data-stage className="min-h-full max-w-7xl mx-auto px-5 md:px-10 pt-32 pb-8 flex flex-col justify-between gap-12">
           <div className="max-w-xl md:mt-[6vh]">
             <h1 className="scene-title text-4xl md:text-6xl font-bold leading-[1.08] tracking-tight">
-              Инвестируй в&nbsp;недвижимость от&nbsp;$50
+              Инвестируй в&nbsp;недвижимость от&nbsp;$85
             </h1>
             <p className="scene-title mt-5 text-lg md:text-xl leading-relaxed max-w-lg">
               Покупай доли реальных объектов в виде токенов на Solana. Получай доход от аренды автоматически.

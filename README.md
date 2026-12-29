@@ -4,7 +4,7 @@
 [![Solana](https://img.shields.io/badge/Solana-devnet-9945FF)](https://solana.com)
 [![Hackathon](https://img.shields.io/badge/Decentrathon-2026-14F195)](https://colosseum.org)
 
-> Buy fractional ownership of real estate from $50 and earn rental income automatically on Solana.
+> Buy fractional ownership of real estate from $85 and earn rental income automatically on Solana.
 
 [Live Demo](https://solestate-lac.vercel.app)
 
